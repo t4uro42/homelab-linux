@@ -1,0 +1,13 @@
+# Sito generato da MkDocs (lo costruira GitHub)
+site/
+# Ambiente virtuale Python
+.venv/
+# Rete di sicurezza: chiavi e segreti non vanno mai nel repository
+id_*
+*.key
+*.pem
+.env
+# File di sistema ed editor
+Thumbs.db
+desktop.ini
+.vscode/
